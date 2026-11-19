@@ -1,7 +1,7 @@
 variable "owner" {
   description = "owner of the bucket"
   type        = string
-  
+
 }
 
 # variable "instance_type" {
