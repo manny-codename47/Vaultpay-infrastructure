@@ -46,6 +46,7 @@ locals {
     environment = var.environment
     deployment  = "terraform-learning"
     region      = data.aws_region.current.region
+    Date        = timestamp()
   }
 }
 
